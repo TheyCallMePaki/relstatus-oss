@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Estedad — variable, every weight in one 120KB file */
+@font-face {
+  font-family: 'Estedad';
+  src: url('/fonts/Estedad-Variable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Lalezar — rounded display face for headings */
+@font-face {
+  font-family: 'Lalezar';
+  src: url('/fonts/Lalezar-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-ui: 'Estedad', system-ui, sans-serif;
+  --font-display: 'Lalezar', 'Estedad', sans-serif;
+  --radius-cute: 1.25rem;
+}
+
+:root,
+:root[data-theme="light"] {
+  --bg: #fff7fa;
+  --surface: #ffffff;
+  --ink: #2b2430;
+  --muted: #8a7f92;
+  --border: rgba(43, 36, 48, 0.10);
+  --accent: #ff7eb6;
+  --accent-deep: #e0568f;
+  --accent-soft: rgba(255, 126, 182, 0.20);
+}
+
+:root[data-theme="dark"] {
+  --bg: #16121b;
+  --surface: #201a27;
+  --ink: #f2ecf5;
+  --muted: #a396ad;
+  --border: rgba(242, 236, 245, 0.12);
+  --accent: #ff8fc0;
+  --accent-deep: #c9457a;
+  --accent-soft: rgba(255, 143, 192, 0.22);
+}
+
+html {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0;
+}

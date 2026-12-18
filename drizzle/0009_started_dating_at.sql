@@ -1,0 +1,1 @@
+ALTER TABLE "panels" ADD COLUMN "started_dating_at" timestamp with time zone;

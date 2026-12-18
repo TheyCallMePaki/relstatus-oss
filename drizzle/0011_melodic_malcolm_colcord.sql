@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "sound_muted" boolean DEFAULT false NOT NULL;
